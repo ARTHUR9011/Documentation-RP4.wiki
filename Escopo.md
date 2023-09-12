@@ -1,0 +1,1 @@
+Inicialmento o projeto consistia em um sistema de controle de transito de uma cidade inteligente, mas devido a falta de hardware para uma possivel aplicação do projeto original com auxilio dos professores alteramos o escopo do nosso projeto para um sistema de recebimento e distribuição de dados por APIs externas que distribui as mensagens recebidas atraves do Apache Kafka
