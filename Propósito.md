@@ -1,0 +1,1 @@
+O proposito do Projeto é aplicar os conhecimentos obtidos durantes as matérias dos semestres anteriores e juntamente com o escopo já aplicado anterirormento em APS(ANALISE E PROJETO DE SOFTWARE). Neste projeto temos que tirar do papel e dos diagrtamas já desenvolvidos um projeto funcional.
