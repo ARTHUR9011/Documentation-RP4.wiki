@@ -1,0 +1,6 @@
+![image](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/7c12e13c-3a5c-4e5f-8e02-64ade3650c60)
+![image](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/79e92fe6-6a50-49ba-8e8b-f1bbc9ff2f6d)
+![image](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/c5e280b7-af1d-46d8-86e1-598bb872dd2f)
+![image](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/085fa388-12e9-4e13-905a-9919cbd00842)
+![image](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/3a6834ec-950b-4d3b-8087-38080933031c)
+![image](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/c1a92281-de31-49a7-8ffa-21b991314dd6)
