@@ -1,0 +1,6 @@
+![Condução Errática](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/24c162e5-83cf-4dc3-8d22-06a3130f1e5c)
+![Detecta Placas](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/147a6919-5cba-401a-8d41-230c6826eec4)
+![DetectarAcidente](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/49c662f9-25f9-4942-a8b3-986d32aff145)
+![GerarRelatórios](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/c0f0eb82-81e2-471f-ba45-b97c07572775)
+![GerenciarVias](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/99c72942-4a63-4bbe-a659-02d2e635526a)
+![MonitorarVelocidade](https://github.com/ARTHUR9011/Documentation-RP4/assets/72285627/dece8b61-8990-456d-8083-6c1e2d898cdb)
