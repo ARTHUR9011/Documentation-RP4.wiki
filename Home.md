@@ -22,7 +22,7 @@
 
     * [2.1.6 Diagramas de Sequencia](https://github.com/ARTHUR9011/Documentation-RP4/wiki/Diagramas-de-Sequencia)
 
-    * [2.1.7 Diagramas de Visão Geral](Diagramas de Visão Geral)
+    * [2.1.7 Diagramas de Visão Geral](https://github.com/ARTHUR9011/Documentation-RP4/wiki/Diagramas-de-Visão-Geral)
 
 [**3. Requisitos Específicos**]
 
